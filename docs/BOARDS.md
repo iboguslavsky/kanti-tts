@@ -11,6 +11,7 @@ Kanti Tiny has run on a real ESP32-C3 and a real ESP32-P4. It has not run on the
 | ESP32-S3 N8R2 | Yes | 535,872 | 0.60 to 1.09 | the chip: ESP32-S3 with 2 MB of PSRAM | Not yet |
 | ESP32 with PSRAM (WROVER) | Yes | 518,400 | 5.0 to 23 | the chip: ESP32 with 4 MB of PSRAM | Not yet |
 | ESP32-P4 with PSRAM | Yes | 531,696 | 0.50, measured |  | Olimex ESP32-P4-PC: 50 of 50 sentences, every sample right |
+| ESP32-S31 with PSRAM | Yes | ~532,000 | 0.772, measured |  | Waveshare ESP32-S31-Zero (v0.0, 320 MHz): 50 of 50 sentences, every sample right ([notes](ESP32-S31.md)) |
 | Raspberry Pi Pico 2, Arm cores | Yes | 518,384 | 7.9 to 33 | the processor only: Cortex-M33 | Not yet |
 | Raspberry Pi Pico 2, RISC-V cores | Yes | 518,400 | 14 to 85 | the processor only: 32-bit RISC-V | Not yet |
 | Teensy 4.1 | Yes | 518,384 | 1.4 to 7.2 | the processor only: Cortex-M7 | Not yet |

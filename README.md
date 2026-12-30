@@ -176,11 +176,12 @@ It uses about 0.5 MB of working memory. The weights are also in [`weights/kanti-
 
 ## On a chip
 
-**Will it talk on my board?** Kanti Tiny needs about 0.5 MB of RAM. Its ESP32-C3 build needs 287 KB and no extra memory chip. Kanti Tiny has run on a real ESP32-C3 and a real ESP32-P4. It has not run on the other boards yet, and their speeds are estimates.
+**Will it talk on my board?** Kanti Tiny needs about 0.5 MB of RAM. Its ESP32-C3 build needs 287 KB and no extra memory chip. Kanti Tiny has run on a real ESP32-C3, a real ESP32-P4 and a real ESP32-S31. It has not run on the other boards yet, and their speeds are estimates.
 
 | Board | Kanti Tiny | Speed, estimated unless it says measured | Checked so far |
 |---|---|---|---|
 | ESP32-P4 with PSRAM | Fits, [with the vector unit](docs/ESP32-P4.md) | 0.5 seconds of work for each second of speech, on two cores, measured | Real board |
+| ESP32-S31 with PSRAM | Fits, [with the vector unit](docs/ESP32-S31.md) | 0.77 seconds of work for each second of speech, on two cores, measured | Real board |
 | ESP32-C3 | Fits, [with its own build](docs/ESP32-C3.md) | 6 seconds of work for each second of speech, measured | Real board |
 | ESP32-S3 N16R8<br>Arduino Nano ESP32 | Fits | May keep up with speech, on two cores | Emulator of the chip |
 | ESP32-S3 N8R2 | Fits | May need a short buffer, on two cores | Emulator of the chip |
